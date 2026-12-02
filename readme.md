@@ -205,8 +205,6 @@ cd miror.ayhanmansur
 |---|---|
 | مخزن این پروژه | [AyhanMansur/miror.ayhanmansur](https://github.com/AyhanMansur/miror.ayhanmansur) |
 | صفحه‌ی وب میرور | [ayhanmansur.github.io/miror.ayhanmansur](https://ayhanmansur.github.io/miror.ayhanmansur/) |
-| نصب‌کننده‌ی کانفیگ برای پنل‌ها | [AyhanMansur/AyhanX-Direct](https://github.com/AyhanMansur/AyhanX-Direct) |
-| اسکنر آی‌پی و دامنه | [AyhanMansur/AyhanX-Fredom-Scanner](https://github.com/AyhanMansur/AyhanX-Fredom-Scanner) |
 
 ---
 
